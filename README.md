@@ -221,6 +221,12 @@ Turn ideas into reality.
 C:\Users\tharun> status
 Always learning. Always building.
 
+C:\Users\tharun> open mochi
+Mochi.exe launched. Stay curious.
+
+C:\Users\tharun> help
+whoami | mission | status | open mochi | help
+
 C:\Users\tharun> _
 ```
 
