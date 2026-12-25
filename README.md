@@ -137,7 +137,7 @@ C:\Users\tharun> _
 
 <div align="center">
 
-*Thanks for stopping by. Keep exploring. Keep creating. Keep building.*
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/profile-footer.svg" width="100%" alt="Keep exploring, keep creating, keep building" />
 
 <img src="https://komarev.com/ghpvc/?username=taru9-011&style=flat-square&color=2563EB&label=PROFILE+VISITORS" alt="Profile visitor counter" />
 
