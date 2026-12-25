@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:14213D,100:2563EB&height=210&section=header&text=THARUN&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20BUILDER%20%E2%80%A2%20CREATOR&descAlignY=60&descSize=16" width="100%" alt="Tharun — Developer, Builder, Creator" />
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/profile-header.svg" width="100%" alt="Custom animated Tharun profile header" />
 
 ### Turning curiosity into code, and ideas into reality.
 
@@ -57,7 +57,7 @@ A few projects and experiments from my GitHub workspace:
 | [Personal Website](https://github.com/taru9-011/personal-website) | My personal website and developer portfolio. |
 | [GamingDubAI](https://github.com/taru9-011/GamingDubAI) | An AI-powered gaming dialogue and translation experiment. |
 | [Cloud-SSD](https://github.com/taru9-011/Cloud-SSD) | A cloud storage and gaming library concept. |
-| [ITACHI](https://github.com/taru9-011/ITACHI) | A personal AI assistant experiment. |
+| [ITACHI](https://github.com/taru9-011/ITACHI-) | A personal AI assistant experiment. |
 
 ## `offscreen` — Outside the editor
 
