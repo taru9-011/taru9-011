@@ -1,0 +1,68 @@
+name: Refresh profile extras
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Choose the seasonal artwork"
+        required: true
+        type: choice
+        default: winter
+        options:
+          - winter
+          - spring
+          - summer
+          - autumn
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate activity log and seasonal artwork
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const season = (context.eventName === 'workflow_dispatch' && context.payload.inputs?.season) || 'winter';
+            const events = await github.paginate(github.rest.activity.listPublicEventsForUser, {
+              username: owner,
+              per_page: 100
+            });
+            const pushes = events.filter(e => e.type === 'PushEvent').slice(0, 8);
+            const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+            const rows = pushes.length ? pushes.map((e, i) => {
+              const repoName = e.repo?.name?.replace(owner + '/', '') || 'repository';
+              const count = e.payload?.commits?.length || 0;
+              const date = new Date(e.created_at).toISOString().slice(0, 10);
+              return '<text x="48" y="' + (126 + i * 31) + '" fill="#DCEBFF" font-family="monospace" font-size="15">' +
+                esc(date + '  /  ' + repoName + '  /  ' + count + ' commit(s)') + '</text>';
+            }).join('') : '<text x="48" y="126" fill="#DCEBFF" font-family="monospace" font-size="15">No recent public push events yet. The next build starts here.</text>';
+            const logSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430"><rect width="1000" height="430" rx="22" fill="#0A1020"/><text x="48" y="62" fill="#93C5FD" font-family="monospace" font-size="13" letter-spacing="3">LIVE FROM THE PUBLIC GITHUB EVENT FEED</text><text x="48" y="98" fill="#F8FAFC" font-family="Segoe UI,Arial" font-size="29" font-weight="700">Recent build log</text>' + rows + '<text x="48" y="390" fill="#7893B8" font-family="monospace" font-size="11">AUTO-REFRESHED DAILY · SOURCE: PUBLIC GITHUB EVENTS</text></svg>';
+            fs.mkdirSync('assets', {recursive:true});
+            fs.writeFileSync('assets/build-log.svg', logSvg);
+            const themes = {
+              winter: ['#07111F','#1D3760','#EAF5FF','WINTER MODE','QUIET SKIES · CLEAR THOUGHTS · NEW IDEAS'],
+              spring: ['#0B1A18','#24534B','#C9F7DF','SPRING MODE','FRESH IDEAS · NEW GROWTH · NEW BUILDS'],
+              summer: ['#17130B','#59431D','#FFE7A8','SUMMER MODE','BRIGHT DAYS · BIG IDEAS · BOLD BUILDS'],
+              autumn: ['#1A100D','#59301F','#FFD2A3','AUTUMN MODE','SLOW DOWN · LOOK CLOSER · KEEP CREATING']
+            };
+            const [a,b,fg,title,tag] = themes[season] || themes.winter;
+            const dots = Array.from({length:28},(_,i) => {
+              const x = 35 + ((i*137)%930), y = 25 + ((i*71)%190);
+              return '<circle cx="' + x + '" cy="' + y + '" r="' + (i%3+1) + '" fill="' + fg + '" opacity=".65"/>';
+            }).join('');
+            const seasonSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250"><defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></linearGradient></defs><rect width="1000" height="250" rx="22" fill="url(#b)"/>' + dots + '<text x="500" y="112" text-anchor="middle" fill="' + fg + '" font-family="Segoe UI,Arial" font-size="42" font-weight="700" letter-spacing="5">' + title + '</text><text x="500" y="151" text-anchor="middle" fill="' + fg + '" font-family="monospace" font-size="13" letter-spacing="3">' + tag + '</text></svg>';
+            fs.writeFileSync('assets/seasonal-mode.svg', seasonSvg);
+      - name: Commit generated profile artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/build-log.svg assets/seasonal-mode.svg
+          git diff --cached --quiet || (git commit -m "Refresh profile build log and seasonal artwork" && git push)
