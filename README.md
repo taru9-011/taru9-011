@@ -107,16 +107,16 @@ A few projects and experiments from my GitHub workspace:
 <summary>▶ Open terminal.exe</summary>
 
 ```console
-C:\\Users\\tharun> whoami
+C:\Users\tharun> whoami
 Tharun — developer, builder, creator
 
-C:\\Users\\tharun> mission
+C:\Users\tharun> mission
 Turn ideas into reality.
 
-C:\\Users\\tharun> status
+C:\Users\tharun> status
 Always learning. Always building.
 
-C:\\Users\\tharun> _
+C:\Users\tharun> _
 ```
 
 **System note:** There is no final version. Keep exploring.
