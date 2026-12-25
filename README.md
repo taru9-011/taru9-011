@@ -162,6 +162,18 @@ Mochi and Bunny are the unofficial guardians of this little corner of GitHub. Th
 - **Learn in public:** experiments, mistakes, and progress are all part of the process.
 - **Make it useful:** technology is most interesting when it helps someone do something better.
 
+## `universe` — Open the companion experience
+
+<div align="center">
+
+[![THARUN.EXE](https://img.shields.io/badge/OPEN-THARUN.EXE-14294A?style=for-the-badge&logo=github&logoColor=white)](https://taru9-011.github.io/taru9-011/)
+
+</div>
+
+A separate interactive space for the desktop concept, live public repository radar, Mochi mini-games, terminal, seasonal themes, and a browser-local time capsule.
+
+Source: [universe/index.html](https://github.com/taru9-011/taru9-011/blob/main/universe/index.html).
+
 ## `passport` — Developer passport
 
 <div align="center">
