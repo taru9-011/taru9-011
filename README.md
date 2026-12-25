@@ -162,6 +162,81 @@ Mochi and Bunny are the unofficial guardians of this little corner of GitHub. Th
 - **Learn in public:** experiments, mistakes, and progress are all part of the process.
 - **Make it useful:** technology is most interesting when it helps someone do something better.
 
+## `passport` — Developer passport
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/developer-passport.svg" width="100%" alt="Tharun's digital creator passport" />
+
+</div>
+
+A playful snapshot of this corner of the internet: student, developer, builder, and explorer. This is a profile identity card, not an official document.
+
+## `tharun-os` — A desktop from another universe
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/tharun-os.svg" width="100%" alt="THARUN OS simulated desktop interface" />
+
+</div>
+
+A visual concept for a personal developer operating system. This README preview is an illustration; interactive desktop features belong in a companion website.
+
+## `memory-gallery` — Visual memory gallery
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/memory-gallery.svg" width="100%" alt="Frames reserved for personal desk, photography and favourite places" />
+
+</div>
+
+A space for real photographs, project snapshots, desk setups, and places worth remembering. These frames are placeholders until I add my own photos.
+
+## `time-capsule` — Notes to a future me
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/time-capsule.svg" width="100%" alt="A note to a future version of myself" />
+
+</div>
+
+A small archive for lessons learned, ideas worth revisiting, and notes written along the journey.
+
+## `achievement-galaxy` — Milestones, not rankings
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/achievement-galaxy.svg" width="100%" alt="A constellation of personal learning milestones" />
+
+</div>
+
+Every star can represent a project shipped, a concept understood, a new skill explored, or a problem solved. This is a personal progress map, not a competition.
+
+## `explorer-map` — My curiosity map
+
+| Territory | Currently curious about |
+| --- | --- |
+| Software | Web and app development |
+| Creative technology | UI, motion, and digital experiences |
+| Artificial intelligence | Practical AI experiments |
+| Hardware | PCs, components, and performance |
+| Science | Space, astronomy, and futuristic ideas |
+| Storytelling | Photography, films, and visual worlds |
+
+## `version-history` — A work in progress
+
+| Edition | Chapter |
+| --- | --- |
+| v1.0 | Curiosity becomes the first experiments |
+| v2.0 | More projects, tools, and things to learn |
+| v3.0 | Building a personal digital universe |
+
+These are playful chapters in a learning journey, not software releases or claims of expertise.
+
+## `arcade` — Mochi's mini arcade
+
+Mochi's arcade is the home for tiny puzzles, visual experiments, and playful discoveries. The README cannot run JavaScript games; interactive games need a separate webpage.
+
 ## `build-log` — Recent activity
 
 <div align="center">
