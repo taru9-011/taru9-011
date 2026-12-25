@@ -25,6 +25,16 @@ Hey! I'm **Tharun**, a student developer from India who enjoys exploring technol
 
 > I don't just want to use technology. I want to understand it, build with it, and create something meaningful.
 
+## `constellation` — My technology universe
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/tech-constellation.svg" width="100%" alt="A constellation connecting the languages and tools I explore" />
+
+</div>
+
+The tools are just the beginning. The interesting part is what you make with them.
+
 ## `toolbox` — Technologies & tools
 
 **Languages and technologies I've worked with**
@@ -47,6 +57,16 @@ Hey! I'm **Tharun**, a student developer from India who enjoys exploring technol
 
 *This list reflects tools I've explored and used; I'm still learning and expanding it.*
 
+## `the-journey` — Still becoming
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/developer-journey.svg" width="100%" alt="My journey from curiosity to building and what's next" />
+
+</div>
+
+No fixed finish line. Just curiosity, practice, experiments, and the next idea.
+
 ## `workbench` — Things I've built
 
 A few projects and experiments from my GitHub workspace:
@@ -59,6 +79,18 @@ A few projects and experiments from my GitHub workspace:
 | [Cloud-SSD](https://github.com/taru9-011/Cloud-SSD) | A cloud storage and gaming library concept. |
 | [ITACHI](https://github.com/taru9-011/ITACHI-) | A personal AI assistant experiment. |
 
+## `launchpad` — Explore my workspace
+
+| Destination | Explore |
+| --- | --- |
+| ⚙️ [TGSR](https://github.com/taru9-011/TGSR) | PC and gaming performance toolkit |
+| 🌐 [Personal Website](https://github.com/taru9-011/personal-website) | Personal web project |
+| 🎮 [GamingDubAI](https://github.com/taru9-011/GamingDubAI) | Gaming + AI experiment |
+| ☁️ [Cloud-SSD](https://github.com/taru9-011/Cloud-SSD) | Cloud storage project |
+| 🌀 [ITACHI](https://github.com/taru9-011/ITACHI-) | Personal assistant experiment |
+| 🪐 [tharun-space](https://github.com/taru9-011/tharun-space) | Creative web space |
+| 🔎 [foo.ng](https://github.com/taru9-011/foo.ng) | Free subdomain project |
+
 ## `offscreen` — Outside the editor
 
 - 🎮 Gaming and discovering new games.
@@ -68,6 +100,16 @@ A few projects and experiments from my GitHub workspace:
 - 📸 Photography and visual creativity.
 - 🖥️ PC hardware, software, and new technology.
 - 🎨 Minimal design and thoughtful digital experiences.
+
+## `companions` — The tiny guardians
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/mochi-and-bunny.svg" width="100%" alt="Mochi the ghost and Bunny, the tiny guardians of my workbench" />
+
+</div>
+
+Mochi and Bunny are the unofficial guardians of this little corner of GitHub. They supervise experiments, protect unfinished ideas, and occasionally appear where you least expect them.
 
 ## `now` — Currently exploring
 
@@ -120,6 +162,24 @@ C:\Users\tharun> _
 ```
 
 **System note:** There is no final version. Keep exploring.
+
+</details>
+
+<details>
+<summary>✦ A note from Mochi & Bunny</summary>
+
+```text
+  .-.
+ (o o)    MOCHI: keep going.
+ | O \
+  `~~~'
+
+ (\\_/)
+ ( •.•)   BUNNY: one more idea?
+ / >✨
+```
+
+**Secret message:** The best projects often start as a tiny "what if?"
 
 </details>
 
