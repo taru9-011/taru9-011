@@ -57,6 +57,20 @@ The tools are just the beginning. The interesting part is what you make with the
 
 *This list reflects tools I've explored and used; I'm still learning and expanding it.*
 
+## `spotlight` — Project spotlight
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/project-spotlight.svg" width="100%" alt="Featured projects from my GitHub workspace" />
+
+</div>
+
+A few projects from the workbench:
+
+- [TGSR](https://github.com/taru9-011/TGSR) — Windows PC performance toolkit.
+- [GamingDubAI](https://github.com/taru9-011/GamingDubAI) — AI-powered gaming dialogue experiment.
+- [Cloud-SSD](https://github.com/taru9-011/Cloud-SSD) — Cloud storage and gaming library concept.
+
 ## `the-journey` — Still becoming
 
 <div align="center">
@@ -90,6 +104,26 @@ A few projects and experiments from my GitHub workspace:
 | 🌀 [ITACHI](https://github.com/taru9-011/ITACHI-) | Personal assistant experiment |
 | 🪐 [tharun-space](https://github.com/taru9-011/tharun-space) | Creative web space |
 | 🔎 [foo.ng](https://github.com/taru9-011/foo.ng) | Free subdomain project |
+
+## `soundtrack` — The current soundscape
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/music-moodboard.svg" width="100%" alt="Music moodboard: cinematic, phonk, rock, pop and lo-fi" />
+
+</div>
+
+A little soundtrack for coding, thinking, and late-night ideas. This is a visual moodboard, not a live music player.
+
+## `seasonal` — A changing little corner
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/seasonal-mode.svg" width="100%" alt="Seasonal profile artwork" />
+
+</div>
+
+The artwork can be switched between winter, spring, summer, and autumn from the **Refresh profile extras** workflow.
 
 ## `offscreen` — Outside the editor
 
@@ -128,6 +162,16 @@ Mochi and Bunny are the unofficial guardians of this little corner of GitHub. Th
 - **Learn in public:** experiments, mistakes, and progress are all part of the process.
 - **Make it useful:** technology is most interesting when it helps someone do something better.
 
+## `build-log` — Recent activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/build-log.svg" width="100%" alt="Automatically refreshed recent public GitHub push activity" />
+
+</div>
+
+This panel is refreshed daily from publicly available GitHub push events. It may not show every repository activity.
+
 ## `activity` — My GitHub in motion
 
 <div align="center">
@@ -142,6 +186,25 @@ Mochi and Bunny are the unofficial guardians of this little corner of GitHub. Th
 <img src="https://raw.githubusercontent.com/taru9-011/taru9-011/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph snake" />
 
 </div>
+
+## `star-map` — Something hidden in the sky
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/taru9-011/taru9-011/main/assets/secret-star-map.svg" width="100%" alt="A secret constellation map" />
+
+</div>
+
+<details>
+<summary>✦ You found the first constellation. Open the star keeper's note.</summary>
+
+**Mochi:** Every star is a small idea.
+
+**Bunny:** Every idea deserves a chance to become something.
+
+**Both:** Keep looking beyond the obvious.
+
+</details>
 
 ## `terminal` — A tiny hidden corner
 
@@ -162,6 +225,18 @@ C:\Users\tharun> _
 ```
 
 **System note:** There is no final version. Keep exploring.
+
+<details>
+<summary>⌁ Bunny's debug console</summary>
+
+```text
+[OK] Curiosity module loaded
+[OK] Creativity engine online
+[WARN] Too many ideas detected
+[FIX] Build one. Then build another.
+```
+
+</details>
 
 </details>
 
