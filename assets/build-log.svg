@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Build log awaiting its first automatic refresh">
+<rect width="1000" height="300" rx="22" fill="#0A1020"/>
+<text x="48" y="62" fill="#93C5FD" font-family="monospace" font-size="13" letter-spacing="3">PROFILE ACTIVITY / BUILD LOG</text>
+<text x="48" y="112" fill="#F8FAFC" font-family="Segoe UI,Arial" font-size="30" font-weight="700">The next build starts here.</text>
+<text x="48" y="164" fill="#DCEBFF" font-family="monospace" font-size="16">[ READY ] Waiting for the first profile refresh workflow run.</text>
+<text x="48" y="252" fill="#7893B8" font-family="monospace" font-size="11">THIS PANEL WILL BE UPDATED DAILY FROM PUBLIC GITHUB PUSH EVENTS</text>
+</svg>
